@@ -34,7 +34,7 @@ importlib-metadata==6.11.0
     # via opentelemetry-api
 joblib==1.2.0
     # via scikit-learn
-lightgbm==3.3.4
+lightgbm==4.7.0
     # via pythie-serving (setup.py)
 numpy==1.26.4
     # via

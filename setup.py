@@ -6,7 +6,7 @@ with open("VERSION") as version_file:
     version = version_file.read().strip()
 
 extras_require_serving = [
-    "lightgbm~=3.3.2",
+    "lightgbm~=4.7.0",
     "xgboost~=0.90",
     "treelite_runtime~=2.2.2",
     "scikit-learn~=1.2.0",
